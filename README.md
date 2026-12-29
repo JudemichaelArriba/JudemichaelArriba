@@ -1,109 +1,41 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jude%20Michael%20T.%20%20Arriba&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Student+Developer+%F0%9F%9A%80;Building+Amazing+Things+%E2%9C%A8" alt="Typing SVG" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=JudemichaelArriba&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/JudemichaelArriba?label=Followers&style=flat-square&color=blue" alt="Followers"/>
+<p align="center">
+  <img src="./assets/title.svg" width="100%" alt="Jude Michael Arriba, student developer">
 </p>
 
-</div>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Pixel art of a developer coding at a desk in a modern apartment, with a sunset city outside the window and a black cat on a bench">
+</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### Hi, I'm Jude 👋
 
-## 🚀 About Me
+I'm a student developer who likes building the whole thing: the website, the mobile app, the API they talk to, and the database behind it.
 
-```typescript
-const judemichael = {
-    code: ["JavaScript", "TypeScript", "PHP", "Python", "Java", "Kotlin", "Dart"],
-    technologies: {
-        frontend: {
-            js: ["Angular"],
-            css: ["Tailwind CSS"]
-        },
-        backend: ["Laravel", "PHP", "Python", "Java"],
-        mobile: ["Kotlin", "Flutter"],
-        databases: ["MySQL", "Firebase Realtime Database"]
-    },
-    currentlyLearning: "Always exploring new technologies 🌱",
-    funFact: "I debug with console.log() 😄"
-};
-```
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./assets/i-stack.svg" alt="" align="absmiddle"> <b>What I make</b><br>Web apps with Angular, mobile apps with Kotlin and Flutter</td>
+    <td width="50%" valign="top"><img src="./assets/i-hardware.svg" alt="" align="absmiddle"> <b>Lately</b><br>Software that talks to hardware</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="./assets/i-learning.svg" alt="" align="absmiddle"> <b>Always learning</b><br>Exploring new technologies, one project at a time</td>
+    <td valign="top"><img src="./assets/i-debug.svg" alt="" align="absmiddle"> <b>My advanced debugging tool</b><br><code>console.log("pls work")</code> 😭</td>
+  </tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+## What I build
 
-## 💻 Tech Stack
+<img src="./assets/building.svg" width="100%" alt="A building with four connected rooms. Web: Angular and Tailwind CSS. Mobile: Kotlin and Flutter. API: Laravel, Python and Java. Data: MySQL and Firebase. Web and Mobile send data to the API, and the API sends it to the databases.">
 
-<div align="center">
+## Toolkit
 
-### Frontend Development
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+<img src="./assets/toolkit.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, Angular, Tailwind, PHP, Laravel, Python, Java, Kotlin, Flutter, Dart, MySQL, Firebase, Git, GitHub, VS Code and Postman">
 
-### Backend Development
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+## Say hello
 
-### Mobile Development
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<p>
+  <a href="https://arribajudemichael.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio"></a>
+  <a href="mailto:arriba.judemichael@gmail.com"><img src="./assets/btn-gmail.svg" alt="Gmail"></a>
+  <a href="https://www.facebook.com/share/177BJuVMX9/"><img src="./assets/btn-facebook.svg" alt="Facebook"></a>
+  <a href="https://www.instagram.com/judemichaelt.arriba?igsh=MWYwNDR2cmI3NmFzOA=="><img src="./assets/btn-instagram.svg" alt="Instagram"></a>
+</p>
 
-### Database & Backend Services
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & Others
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=JudemichaelArriba&theme=radical&hide_border=true&background=0D1117&stroke=6C63FF&ring=6C63FF&fire=ff6b6b&currStreakLabel=6C63FF" alt="GitHub Streak"/>
-</div>
-
-
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arriba.judemichael@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/177BJuVMX9/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/judemichaelt.arriba?igsh=MWYwNDR2cmI3NmFzOA==)
-
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-
-### 💭 Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-</div>
-
-<div align="center">
-  ✨ Show some ❤️ by starring some repositories!
-  
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
+<img src="./assets/footer.svg" width="100%" alt="Pixel art of a black cat on a window ledge at night, with the moon over a river city">
