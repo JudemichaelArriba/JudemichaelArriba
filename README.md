@@ -32,10 +32,10 @@ I'm a student developer who likes building the whole thing: the website, the mob
 ## Say hello
 
 <p>
-  <a href="https://arribajudemichael.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="mailto:arriba.judemichael@gmail.com"><img src="./assets/btn-gmail.svg" alt="Gmail"></a>
-  <a href="https://www.facebook.com/share/177BJuVMX9/"><img src="./assets/btn-facebook.svg" alt="Facebook"></a>
-  <a href="https://www.instagram.com/judemichaelt.arriba?igsh=MWYwNDR2cmI3NmFzOA=="><img src="./assets/btn-instagram.svg" alt="Instagram"></a>
+  <a href="https://arribajudemichael.vercel.app"><img src="./assets/btn-portfolio.svg" width="200" alt="Portfolio"></a>
+  <a href="mailto:arriba.judemichael@gmail.com"><img src="./assets/btn-gmail.svg" width="200" alt="Gmail"></a>
+  <a href="https://www.facebook.com/share/177BJuVMX9/"><img src="./assets/btn-facebook.svg" width="200" alt="Facebook"></a>
+  <a href="https://www.instagram.com/judemichaelt.arriba?igsh=MWYwNDR2cmI3NmFzOA=="><img src="./assets/btn-instagram.svg" width="200" alt="Instagram"></a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="Pixel art of a black cat on a window ledge at night, with the moon over a river city">
